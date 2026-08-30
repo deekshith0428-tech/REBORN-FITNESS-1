@@ -13,7 +13,7 @@ export default function About() {
           <div className="relative" data-reveal>
             <div className="relative rounded-3xl overflow-hidden orange-glow">
               <img
-                src="/images/about/about image.jpeg"
+                src="/images/about/about%20image.jpeg"
                 alt="Reborn Fitness Studio interior"
                 className="w-full h-[520px] object-cover"
               />

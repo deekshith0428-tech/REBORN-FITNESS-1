@@ -92,7 +92,7 @@ export default function Hero() {
                 <video
                   ref={videoRef}
                   className="h-full w-full object-cover"
-                  src="/GYM%20VIDEO.mp4"
+                  src="/gym-video.mp4"
                   autoPlay
                   loop
                   muted
