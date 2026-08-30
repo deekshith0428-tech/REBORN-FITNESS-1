@@ -4,11 +4,11 @@ import { Menu, X } from 'lucide-react';
 const navLinks = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
-  { label: 'Programs', href: '#programs' },
+  { label: 'Reviews', href: '#reviews' },
   { label: 'Trainers', href: '#trainers' },
+  { label: 'Programs', href: '#programs' },
   { label: 'Pricing', href: '#pricing' },
   { label: 'Gallery', href: '#gallery' },
-  { label: 'Reviews', href: '#reviews' },
   { label: 'Contact', href: '#contact' },
 ];
 
@@ -58,7 +58,7 @@ export default function Navbar() {
           aria-label="Reborn Fitness Studio home"
         >
           <img
-            src="/images/reborn-logo.png"
+            src="/images/logo/logo%201.png"
             alt="Reborn Fitness Studio"
             className="logo w-[130px] h-auto object-contain block group-hover:scale-105 transition-transform duration-300 opacity-100"
           />

@@ -15,7 +15,7 @@ export default function Footer() {
               className="inline-flex items-center gap-2 mb-5 rounded-xl border border-white/10 bg-white/[0.02] px-2 py-1.5 shadow-[0_0_20px_rgba(255,255,255,0.04)] backdrop-blur-sm"
               aria-label="Reborn Fitness Studio home"
             >
-              <img src="/images/reborn-logo.png" alt="Reborn Fitness Studio" className="logo w-[140px] h-auto object-contain block" />
+              <img src="/images/logo/logo%201.png" alt="Reborn Fitness Studio" className="logo w-[140px] h-auto object-contain block" />
             </a>
             <p className="text-white/50 leading-relaxed mb-6">
               Transform your body and life at Reborn Fitness Studio. Premium training, expert coaches, real results.

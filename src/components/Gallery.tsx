@@ -10,8 +10,6 @@ const galleryImages = [
   '/images/gallery/19025.webp',
   '/images/gallery/19037.webp',
   '/images/gallery/19043.webp',
-  '/images/gallery/19052.webp',
-  '/images/gallery/19061.webp',
   '/images/gallery/19064.webp',
   '/images/gallery/19070.webp',
   '/images/gallery/19073.webp',
@@ -70,7 +68,7 @@ export default function Gallery() {
 
         <div
           ref={galleryGridRef}
-          className={`grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 auto-rows-[220px] gap-3 md:gap-4 ${
+          className={`grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 auto-rows-[220px] gap-3 md:gap-4 py-2 ${
             galleryVisible ? 'gallery-grid-visible' : 'gallery-grid-hidden'
           }`}
         >

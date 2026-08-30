@@ -50,13 +50,13 @@ function App() {
       <Navbar />
       <Hero />
       <About />
-      <Programs />
-      <Facilities />
-      <Gallery />
-      <Trainers />
       <Reviews />
-      <Statistics />
+      <Trainers />
+      <Programs />
       <Pricing />
+      <Gallery />
+      <Facilities />
+      <Statistics />
       <FAQ />
       <CTABanner />
       <Contact />

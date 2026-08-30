@@ -13,7 +13,7 @@ export default function About() {
           <div className="relative" data-reveal>
             <div className="relative rounded-3xl overflow-hidden orange-glow">
               <img
-                src="/images/about/unnamed_(4).jpg"
+                src="/images/about/about image.jpeg"
                 alt="Reborn Fitness Studio interior"
                 className="w-full h-[520px] object-cover"
               />
@@ -26,7 +26,7 @@ export default function About() {
                   <Trophy className="w-5 h-5 text-brand-orange" />
                 </div>
                 <div>
-                  <div className="text-2xl font-bold">10+</div>
+                  <div className="text-2xl font-bold">4+</div>
                   <span className="text-xs text-white/50 uppercase tracking-wider">Years Experience</span>
                 </div>
               </div>
@@ -53,7 +53,7 @@ export default function About() {
               </div>
               <div className="bg-brand-card border border-brand-border rounded-2xl p-5">
                 <Trophy className="w-6 h-6 text-brand-orange mb-3" />
-                <div className="text-2xl font-bold">15+</div>
+                <div className="text-2xl font-bold">10+</div>
                 <span className="text-xs text-white/50 uppercase tracking-wider">Awards</span>
               </div>
               <div className="bg-brand-card border border-brand-border rounded-2xl p-5">

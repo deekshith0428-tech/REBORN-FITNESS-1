@@ -68,11 +68,11 @@ const trainers: Trainer[] = [
     ],
   },
   {
-    name: 'KUSHI',
+    name: 'KHUSHI',
     experience: '2 years',
-    photo: '/images/trainers/KUSHI.png',
-    alt: 'KUSHI',
-    introduction: 'KUSHI is part of the Reborn coaching team with two years of experience and certified Level 4 training credentials.',
+    photo: '/images/trainers/KHUSHI.png',
+    alt: 'KHUSHI',
+    introduction: 'KHUSHI is part of the Reborn coaching team with two years of experience and certified Level 4 training credentials.',
     qualifications: [
       { label: 'E-REPS Level 4 Certification', icon: BadgeCheck },
       { label: 'SPEFL Level 4 Certification', icon: Award },

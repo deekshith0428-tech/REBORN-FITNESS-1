@@ -87,8 +87,10 @@ export default function Contact() {
               </div>
               <div>
                 <h3 className="font-semibold mb-1">Opening Hours</h3>
-                <p className="text-white/50">Mon - Sat: 5:00 AM - 9:00 PM</p>
-                <p className="text-white/50">Sunday: 6:00 AM - 10:00 PM</p>
+                <p className="text-white/50">Mon - Sat: 5:00 AM - 12:00 PM 
+                and 
+                6:00 PM - 12:00 AM</p>
+                <p className="text-white/50">Sunday: 6:00 AM - 12:00 AM</p>
               </div>
             </div>
 
