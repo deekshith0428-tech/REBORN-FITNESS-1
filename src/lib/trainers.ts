@@ -38,6 +38,7 @@ export const trainers: TrainerProfile[] = [
       'Shaik Mohammed Abuzar brings extensive experience and a broad range of recognised training and nutrition qualifications to Reborn Fitness Studio.',
     specialties: ['Advanced Personal Training', 'Nutrition Coaching', 'Body Transformation', 'Sports Conditioning'],
     qualifications: [
+      'NASM Certified Personal Trainer',
       'EREPS Level 4',
       "Gold's Gym Advanced Personal Training",
       'REPs UAE',
@@ -50,6 +51,10 @@ export const trainers: TrainerProfile[] = [
       'CPR/AED First Aid Certification',
       'Strength & Conditioning Training Specialist — ACE',
     ],
+    certificate: {
+      src: '/images/trainers/certificate.png',
+      alt: 'NASM Certified Personal Trainer certificate for Mohammed Abuzar',
+    },
   },
   {
     name: 'KUSHI',

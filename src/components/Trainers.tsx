@@ -22,6 +22,7 @@ type Trainer = {
   introduction: string;
   qualifications: { label: string; icon: typeof Award }[];
   certificate?: { src: string; alt: string };
+  showCertificateButton?: boolean;
 };
 
 const trainers: Trainer[] = [
@@ -46,6 +47,7 @@ const trainers: Trainer[] = [
       src: '/images/certificates/Screenshot_2026-08-07_221747.png',
       alt: 'EREPS certificate for Yasam Mohan Reddy',
     },
+    showCertificateButton: false,
   },
   {
     name: 'Shaik Mohammed Abuzar',
@@ -54,6 +56,7 @@ const trainers: Trainer[] = [
     alt: 'Shaik Mohammed Abuzar',
     introduction: 'Shaik Mohammed Abuzar brings extensive experience and a broad range of recognised training and nutrition qualifications to Reborn Fitness Studio.',
     qualifications: [
+      { label: 'NASM Certified Personal Trainer', icon: Award },
       { label: 'EREPS Level 4', icon: BadgeCheck },
       { label: "Gold's Gym Advanced Personal Training", icon: Dumbbell },
       { label: 'REPs UAE', icon: ShieldCheck },
@@ -66,6 +69,10 @@ const trainers: Trainer[] = [
       { label: 'CPR/AED First Aid Certification', icon: BadgeCheck },
       { label: 'Strength & Conditioning Training Specialist — ACE', icon: Dumbbell },
     ],
+    certificate: {
+      src: '/images/trainers/certificate.png',
+      alt: 'NASM Certified Personal Trainer certificate for Mohammed Abuzar',
+    },
   },
   {
     name: 'KHUSHI',
@@ -138,7 +145,7 @@ export default function Trainers() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/10 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-7">
-                {trainer.certificate && (
+                {trainer.certificate && trainer.showCertificateButton !== false && (
                   <button
                     type="button"
                     onClick={() => setCertificate(trainer.certificate)}
